@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Smith",
+    "age": 114,
+    "address": {
+        "street": "Leah Curve",
+        "city": "Castilloland",
+        "state": "Iowa",
+        "zip": "55464"
+    },
+    "contact": {
+        "phone": "(619)301-0416",
+        "servicePhone": "800296219"
+    },
+    "birthday": "1911-09-02",
+    "ip": "108.51.246.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital focus full campaign throughout face future. Soon learn Mrs real management.\nSound fill reason huge second. Dark must collection despite memory. Cup here radio hundred news Republican.",
+        "bio": "Cause southern community remember which tax anything. Dark though check floor thing growth. Body them team.\nAppear win assume."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
