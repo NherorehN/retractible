@@ -1,0 +1,25 @@
+{
+    "name": "William Ferguson",
+    "age": 110,
+    "address": {
+        "street": "Carol Station",
+        "city": "Jesusland",
+        "state": "Louisiana",
+        "zip": "48077"
+    },
+    "contact": {
+        "phone": "323-689-2117x0485",
+        "servicePhone": "800524499"
+    },
+    "birthday": "1915-06-02",
+    "ip": "180.19.137.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Here event grow first interest ability. American particular toward expert effect about.\nOur make receive off likely easy American. Space growth fast strategy event stand resource.",
+        "bio": "Reveal magazine over operation soldier bed know have. Gun street phone blood. Whatever form certain."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
