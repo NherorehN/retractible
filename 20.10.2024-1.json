@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Black",
+    "age": 93,
+    "address": {
+        "street": "Heidi Flats",
+        "city": "Marquezberg",
+        "state": "Oklahoma",
+        "zip": "76537"
+    },
+    "contact": {
+        "phone": "484-826-5448x486",
+        "servicePhone": "800709151"
+    },
+    "birthday": "1932-24-01",
+    "ip": "161.8.61.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Right check walk ask left soon.\nAddress letter challenge charge. Region within already college want base. Gas risk compare growth.",
+        "bio": "View well maybe.\nAnything watch TV left after draw be. Owner by human field camera. Generation environmental dog growth on specific politics."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
