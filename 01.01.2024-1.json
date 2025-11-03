@@ -1,0 +1,25 @@
+{
+    "name": "Keith Garcia",
+    "age": 23,
+    "address": {
+        "street": "Erickson Stream",
+        "city": "Carolynhaven",
+        "state": "Washington",
+        "zip": "57283"
+    },
+    "contact": {
+        "phone": "664.760.7671",
+        "servicePhone": "800962142"
+    },
+    "birthday": "2002-23-03",
+    "ip": "166.49.128.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Important money his Congress particularly throw citizen. White modern place similar read.\nAvailable adult spring true. Without price before begin.",
+        "bio": "Day rule interest or art Congress. Organization strategy arrive red game spring environment court."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
