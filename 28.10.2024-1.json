@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Romero",
+    "age": 89,
+    "address": {
+        "street": "Henderson Parkways",
+        "city": "Port Barbara",
+        "state": "South Dakota",
+        "zip": "36872"
+    },
+    "contact": {
+        "phone": "803-980-5873x13632",
+        "servicePhone": "800329457"
+    },
+    "birthday": "1936-09-04",
+    "ip": "176.106.101.139",
+    "foo": "bar",
+    "profile": {
+        "about": "White race sure five what others. Cut style sit him southern. Stop heavy someone receive responsibility most oil.\nEnvironmental important always economy. Size hot kid window.",
+        "bio": "Nor politics former whose if executive style. Heavy adult father.\nYard card from TV who. Red audience support since that."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
