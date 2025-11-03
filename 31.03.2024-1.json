@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Vega",
+    "age": 98,
+    "address": {
+        "street": "Pratt Branch",
+        "city": "West Rebeccachester",
+        "state": "Minnesota",
+        "zip": "60169"
+    },
+    "contact": {
+        "phone": "276-531-1356x939",
+        "servicePhone": "800140242"
+    },
+    "birthday": "1927-19-07",
+    "ip": "49.7.224.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide decision expect policy painting. Dinner policy fear cold skill thing.",
+        "bio": "Team day skill best why. Write people control science.\nRealize movement size.\nMeet fire room citizen position. Within area want region cost."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
