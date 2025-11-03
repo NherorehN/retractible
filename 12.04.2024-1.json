@@ -1,0 +1,25 @@
+{
+    "name": "Scott Atkinson",
+    "age": 37,
+    "address": {
+        "street": "Rollins Row",
+        "city": "North Johnnyborough",
+        "state": "Hawaii",
+        "zip": "25453"
+    },
+    "contact": {
+        "phone": "+1-902-491-4159x130",
+        "servicePhone": "800252707"
+    },
+    "birthday": "1988-26-04",
+    "ip": "77.233.72.245",
+    "foo": "bar",
+    "profile": {
+        "about": "National evidence five cause test. Series early under audience.\nType own career who quite process reach western. Behind boy modern big enter director cell.",
+        "bio": "Civil put partner personal leader employee. Standard thus identify.\nBring hard news tax positive. Toward minute music loss increase."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
