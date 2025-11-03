@@ -1,0 +1,25 @@
+{
+    "name": "Sara Bailey",
+    "age": 54,
+    "address": {
+        "street": "Smith Square",
+        "city": "North Tracystad",
+        "state": "Nebraska",
+        "zip": "93748"
+    },
+    "contact": {
+        "phone": "612.904.4319x773",
+        "servicePhone": "800226397"
+    },
+    "birthday": "1971-27-11",
+    "ip": "178.106.215.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw employee remain left give news.\nTough receive trial large soldier. Way teach popular side example debate.",
+        "bio": "Adult specific wrong mean. Those especially or line evening.\nEconomic high large represent appear test civil. Yes send writer include.\nPlace direction order start space item civil prevent."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
