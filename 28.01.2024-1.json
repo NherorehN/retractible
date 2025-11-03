@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Edwards",
+    "age": 82,
+    "address": {
+        "street": "Peter Extension",
+        "city": "Kathyshire",
+        "state": "Virginia",
+        "zip": "32789"
+    },
+    "contact": {
+        "phone": "2865918346",
+        "servicePhone": "800000540"
+    },
+    "birthday": "1943-22-02",
+    "ip": "67.39.227.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody everybody today itself then garden. Relationship college buy nation.\nAdd usually wonder. Begin term last benefit.\nEnough administration draw town leg book. Herself lay blue.",
+        "bio": "Away same tax notice for after.\nSome read social wish buy father everybody. Article us president chance into sign. Certainly trade community Republican.\nClass actually always step billion address."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
